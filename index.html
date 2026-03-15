@@ -7,113 +7,153 @@
     <link rel="stylesheet" href="style.css">
     <title>Gym Zone</title>
 </head>
-<body>
-
-    <div style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)) ,url(./assets/pexels-cesar-galeao-1673528-3253501.jpg);" class="bg-center bg-cover h-screen">
-        <nav style="top:25px; right: 25px; left:25px; background-color: #29181857; border: 2px solid white;"  class="fixed flex items-center justify-between  border-none  h-20 p-5   rounded-full">
-            <h1  class="text-3xl font-bold text-white"><span style="color: orangered;">G</span>ym <span style="color: orangered;">Z</span>one</h1>
-            <ul class="flex justify-between gap-20 font-semibold text-xl text-white">
-                <il><a class="link-list" href="#About-us">About us</a></il>
-                <il><a class="link-list" href="#our-services">Services</a></il>
-                <il><a class="link-list" href="#projects">Projects</a></il>
-                <il><a class="link-list" href="">FAQ</a></il>
-            </ul>
-            <button id="btn-nav" class="font-semibold rounded-full w-24 h-10 cursor-pointer border-none font-bold">Free Trial</button>
+<body class="bg-black text-white antialiased">
+    
+    <div style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)) ,url('./assets/pexels-cesar-galeao-1673528-3253501.jpg');" class="bg-center bg-cover min-h-screen relative">
+        <nav class="fixed top-0 left-0 right-0 z-50 bg-[#29181880] border-2 border-white rounded-2xl sm:rounded-3xl md:rounded-full mx-2 sm:mx-4 mt-2 sm:mt-4 backdrop-blur-md transition-all duration-300">
+            <div class="flex items-center justify-between px-3 sm:px-4 md:px-10 h-16 sm:h-20">
+                <h1 class="text-lg sm:text-xl md:text-3xl font-bold text-white whitespace-nowrap"><span style="color: orangered;">G</span>ym <span style="color: orangered;">Z</span>one</h1>
+                
+                <ul id="nav-menu" class="hidden absolute top-20 sm:top-24 left-0 right-0 bg-black/95 p-4 sm:p-6 rounded-2xl sm:rounded-3xl md:bg-transparent md:p-0 md:static md:flex md:flex-row md:items-center md:gap-8 lg:gap-10 font-semibold text-base sm:text-lg md:text-xl text-white md:rounded-none z-50">
+                    <li class="mb-3 sm:mb-4 md:mb-0"><a class="link-list transition-colors hover:text-orange-600 active:text-orange-500 block py-2" href="#About-us">About us</a></li>
+                    <li class="mb-3 sm:mb-4 md:mb-0"><a class="link-list transition-colors hover:text-orange-600 active:text-orange-500 block py-2" href="#our-services">Services</a></li>
+                    <li class="mb-0 md:mb-0"><a class="link-list transition-colors hover:text-orange-600 active:text-orange-500 block py-2" href="#FAQ">FAQ</a></li>
+                </ul>
+                
+                <div class="flex items-center gap-2 sm:gap-2 md:gap-4">
+                    <button id="btn-nav" class="font-semibold rounded-full px-3 sm:px-4 md:px-6 h-9 sm:h-10 cursor-pointer border-none font-bold text-xs sm:text-sm md:text-base transition-all whitespace-nowrap active:scale-95">Free Trial</button>
+                    <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none ml-1 sm:ml-2 cursor-pointer active:scale-95 p-1">
+                        <svg class="w-7 h-7 sm:w-8 sm:h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+            </div>
         </nav>
 
-        <div class="flex-col p-15 h-screen">
-            <h1 class="text-7xl pb-20 font-bold text-white pt-30">Push your limits <br> with us</h1>
-            <p class="text-bold pb-10 text-2xl text-white ">Form beginner to advanced, experience workouts <br> designed to help you achieve peak <br> performance and exceed your fitness goals</p>
-            <button style="background-color: #e01c1c; color: white;" class="cursor-pointer text-2xl font-bold border-none text-center h-20 rounded-full w-50" id="btn-join">Join Now >></button>
+        <div class="flex flex-col justify-center px-4 sm:px-6 md:px-12 lg:px-20 min-h-screen pt-20 sm:pt-24 pb-12">
+            <h1 class="text-3xl sm:text-5xl md:text-7xl lg:text-8xl pb-4 sm:pb-6 md:pb-12 font-bold text-white leading-tight mt-6 sm:mt-10 break-words">Push your limits <br class="hidden sm:block"> with us</h1>
+            <p class="font-bold pb-6 sm:pb-8 md:pb-10 text-base sm:text-lg md:text-2xl text-white max-w-2xl leading-relaxed break-words">From beginner to advanced, experience workouts <br class="hidden sm:block"> designed to help you achieve peak <br class="hidden sm:block"> performance and exceed your fitness goals</p>
+            <button style="background-color: #e01c1c; color: white;" class="cursor-pointer text-lg sm:text-xl md:text-2xl font-bold border-none text-center h-14 sm:h-16 md:h-20 rounded-full w-full sm:w-64 transition-transform hover:scale-105 active:scale-95 shadow-lg" id="btn-join">Join Now >></button>
         </div>
     </div>
 
-    <div style="background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,1)) ,url(./assets/pexels-823sl-2294361.jpg);" class="h-screen bg-center bg-cover">
-        <h4 class="p-20 pb-0 text-3xl font-bold" style="color: orangered;" id="About-us">About Us</h4>
-        <h1 class="text-6xl font-bold pl-30 text-white">Your <span>Fitness</span> Journey starts here</h1>
-        <p class="p-15 text-xl font-bold text-white">At Gym Zone, we are dedicated to helping you unlock your full fitness <br> potential With top-tier equipment export trainers, and a welcoming community, <br> we provide the perfect enviroment to push your limits and your goals.</p>
-        <div class="flex">
-        <div class="pl-10">
-            <h1 class="text-5xl font-bold text-white">12<span class="text-orange-600">+</span></h1>
-            <p class="font-semibold text-xl text-white">Years of excellence</p>
-        </div>
-        <div class="pl-10">
-            <h1 class="text-5xl font-bold text-white">27K<span class="text-orange-600">+</span></h1>
-            <p class="font-semibold text-xl text-white">Members</p>
-        </div>
-        <div class="pl-10">
-            <h1 class="text-5xl font-bold text-white">60<span class="text-orange-600">+</span></h1>
-            <p class="font-semibold text-xl text-white">Weekly classes</p>
-        </div>
-        <div class="pl-10">
-            <h1 class="text-5xl font-bold text-white">117<span class="text-orange-600">+</span></h1>
-            <p class="font-semibold text-xl text-white">Expert Trainers</p>
-        </div>
+    <div style="background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,1)) ,url('./assets/pexels-823sl-2294361.jpg');" class="min-h-screen bg-center bg-cover py-12 sm:py-16 md:py-24 px-4 sm:px-6 md:px-20">
+        <h4 class="text-xl sm:text-2xl md:text-3xl font-bold text-orange-600 mb-3 sm:mb-4" id="About-us">About Us</h4>
+        <h1 class="text-3xl sm:text-4xl md:text-6xl font-bold text-white mb-6 sm:mb-8 md:pl-10 leading-tight break-words">Your <span>Fitness</span> Journey starts here</h1>
+        <p class="text-base sm:text-lg md:text-xl font-bold text-white mb-12 sm:mb-16 md:pl-10 max-w-4xl leading-relaxed break-words">At Gym Zone, we are dedicated to helping you unlock your full fitness <br class="hidden lg:block"> potential. With top-tier equipment expert trainers, and a welcoming community, <br class="hidden lg:block"> we provide the perfect environment to push your limits and your goals.</p>
+        
+        <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 md:gap-4 lg:pl-10">
+            <div class="flex flex-col">
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white">12<span class="text-orange-600">+</span></h1>
+                <p class="font-semibold text-sm sm:text-base md:text-xl text-white mt-1 sm:mt-2">Years of excellence</p>
+            </div>
+            <div class="flex flex-col">
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white">27K<span class="text-orange-600">+</span></h1>
+                <p class="font-semibold text-sm sm:text-base md:text-xl text-white mt-1 sm:mt-2">Members</p>
+            </div>
+            <div class="flex flex-col">
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white">60<span class="text-orange-600">+</span></h1>
+                <p class="font-semibold text-sm sm:text-base md:text-xl text-white mt-1 sm:mt-2">Weekly classes</p>
+            </div>
+            <div class="flex flex-col">
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white">117<span class="text-orange-600">+</span></h1>
+                <p class="font-semibold text-sm sm:text-base md:text-xl text-white mt-1 sm:mt-2">Expert Trainers</p>
+            </div>
         </div>
     </div>
 
-    <div style="background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)) ,url(./assets/pexels-leonmart-1552252.jpg);" class="h-300 bg-center bg-cover">
-        <h4 class="p-20 pb-0 text-3xl font-bold" style="color: orangered;" id="our-services">Our Services</h4>
-        <p class="text-5xl font-bold text-white pl-20 pt-5">Unleash your potential:<span style="color: orangered;">premium <br> fitness services </span> tailored for you</p>
-        <p class="text-xl font-semibold text-white pt-10 pl-19">At Gym Zone, we offer personalized fitness services to help you reach your goals. <br> From one-on-one training to heigh-energy classes and recovery sessions. we provide <br> everything you need to succeed in your fitness Journey </p>
-        <div class="pl-20 pt-10 flex flex-row gap-30 ">
-            <div class="flex-col w-75 p-5 bg-center bg-cover" style="border: none; background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)) ,url(./assets/pexels-ivan-samkov-4162449.jpg); border-radius: 25px;">
-                <img src="assets/pexels-victorfreitas-703012.jpg"  class=" w-70 rounded-xl">
-                <h1 class="text-2xl text-white font-bold pt-3" style="padding-left: 35px;">Personal Training</h1>
-                <button class="text-2xl font-bold text-white  rounded-full w-40 h-10 m-7 mb-5 ml-12"  style="border: none; background-color: orangered; align-items: center; justify-content: center;">Join Us</button>
+    <div style="background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)) ,url('./assets/pexels-leonmart-1552252.jpg');" class="py-12 sm:py-16 md:py-24 px-4 sm:px-6 md:px-20 bg-center bg-cover min-h-screen">
+        <h4 class="text-xl sm:text-2xl md:text-3xl font-bold text-orange-600 mb-3 sm:mb-4" id="our-services">Our Services</h4>
+        <p class="text-2xl sm:text-3xl md:text-5xl font-bold text-white mb-4 sm:mb-6 md:pl-10 leading-tight break-words">Unleash your potential:<span style="color: orangered;">premium <br class="hidden md:block"> fitness services </span> tailored for you</p>
+        <p class="text-base sm:text-lg md:text-xl font-semibold text-white mb-12 sm:mb-16 md:pl-10 max-w-4xl leading-relaxed break-words">At Gym Zone, we offer personalized fitness services to help you reach your goals. <br class="hidden lg:block"> From one-on-one training to high-energy classes and recovery sessions, we provide <br class="hidden lg:block"> everything you need to succeed in your fitness Journey.</p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 md:gap-10 lg:px-10">
+            <!-- Service Card 1 -->
+            <div class="flex flex-col items-center sm:items-start p-4 sm:p-6 bg-center bg-cover rounded-2xl sm:rounded-3xl shadow-xl transition-transform hover:-translate-y-2 active:scale-95" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)) ,url('./assets/pexels-ivan-samkov-4162449.jpg');">
+                <img src="assets/pexels-victorfreitas-703012.jpg" alt="Personal Training" class="w-full h-40 sm:h-48 md:h-56 object-cover rounded-xl mb-3 sm:mb-4">
+                <h1 class="text-lg sm:text-xl md:text-2xl text-white font-bold mb-4 sm:mb-6 sm:pl-4">Personal Training</h1>
+                <button class="text-base sm:text-lg md:text-xl font-bold text-white rounded-full w-full sm:w-40 h-11 sm:h-12 bg-orange-600 hover:bg-orange-700 active:bg-orange-800 transition-colors sm:ml-4 cursor-pointer border-none">Join Us</button>
             </div>
-            <div id="cards" class="flex-col w-75 p-5 bg-center bg-cover" style="border: none; background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)) ,url(./assets/pexels-ivan-samkov-4162449.jpg); border-radius: 25px;">
-                <img src="./assets/pexels-expressivestanley-3148452.jpg"  class=" w-70 rounded-xl">
-                <h1 class="text-2xl text-white font-bold pt-3" style="padding-left: 35px;">Football Training</h1>
-                <button class="text-2xl font-bold text-white  rounded-full w-40 h-10 m-7 mb-5 ml-12"  style="border: none; background-color: orangered; align-items: center; justify-content: center;">Join Us</button>
+            <!-- Service Card 2 -->
+            <div class="flex flex-col items-center sm:items-start p-4 sm:p-6 bg-center bg-cover rounded-2xl sm:rounded-3xl shadow-xl transition-transform hover:-translate-y-2 active:scale-95" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)) ,url('./assets/pexels-ivan-samkov-4162449.jpg');">
+                <img src="./assets/pexels-expressivestanley-3148452.jpg" alt="Football Training" class="w-full h-40 sm:h-48 md:h-56 object-cover rounded-xl mb-3 sm:mb-4">
+                <h1 class="text-lg sm:text-xl md:text-2xl text-white font-bold mb-4 sm:mb-6 sm:pl-4">Football Training</h1>
+                <button class="text-base sm:text-lg md:text-xl font-bold text-white rounded-full w-full sm:w-40 h-11 sm:h-12 bg-orange-600 hover:bg-orange-700 active:bg-orange-800 transition-colors sm:ml-4 cursor-pointer border-none">Join Us</button>
             </div>
-            <div class="flex-col w-75 p-5 bg-center bg-cover" style="border: none; background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)) ,url(./assets/pexels-ivan-samkov-4162449.jpg); border-radius: 25px;">
-                <img src="./assets/pexels-mali-1415810.jpg"  class=" w-70 rounded-xl">
-                <h1 class="text-2xl text-white font-bold pt-3" style="padding-left: 35px;">Swimming Training</h1>
-                <button class="text-2xl font-bold text-white  rounded-full w-40 h-10 m-7 mb-5 ml-12"  style="border: none; background-color: orangered; align-items: center; justify-content: center;">Join Us</button>
+            <!-- Service Card 3 -->
+            <div class="flex flex-col items-center sm:items-start p-4 sm:p-6 bg-center bg-cover rounded-2xl sm:rounded-3xl shadow-xl transition-transform hover:-translate-y-2 active:scale-95" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)) ,url('./assets/pexels-ivan-samkov-4162449.jpg');">
+                <img src="./assets/pexels-mali-1415810.jpg" alt="Swimming Training" class="w-full h-40 sm:h-48 md:h-56 object-cover rounded-xl mb-3 sm:mb-4">
+                <h1 class="text-lg sm:text-xl md:text-2xl text-white font-bold mb-4 sm:mb-6 sm:pl-4">Swimming Training</h1>
+                <button class="text-base sm:text-lg md:text-xl font-bold text-white rounded-full w-full sm:w-40 h-11 sm:h-12 bg-orange-600 hover:bg-orange-700 active:bg-orange-800 transition-colors sm:ml-4 cursor-pointer border-none">Join Us</button>
             </div>
-        </div>
-        <div class="pl-20 pt-20 flex flex-row gap-30 ">
-            <div class="flex-col w-75 p-5 bg-center bg-cover" style="border: none; background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.9)) ,url(./assets/pexels-ivan-samkov-4162449.jpg); border-radius: 25px;">
-                <img src="./assets/pexels-markusspiske-1752757.jpg"  class=" w-70 rounded-xl">
-                <h1 class="text-2xl text-white font-bold pt-3" style="padding-left: 35px;">BasketBall Training</h1>
-                <button class="text-2xl font-bold text-white  rounded-full w-40 h-10 m-7 mb-5 ml-12"  style="border: none; background-color: orangered; align-items: center; justify-content: center;">Join Us</button>
+            <!-- Service Card 4 -->
+            <div class="flex flex-col items-center sm:items-start p-4 sm:p-6 bg-center bg-cover rounded-2xl sm:rounded-3xl shadow-xl transition-transform hover:-translate-y-2 active:scale-95" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.9)) ,url('./assets/pexels-ivan-samkov-4162449.jpg');">
+                <img src="./assets/pexels-markusspiske-1752757.jpg" alt="Basketball Training" class="w-full h-40 sm:h-48 md:h-56 object-cover rounded-xl mb-3 sm:mb-4">
+                <h1 class="text-lg sm:text-xl md:text-2xl text-white font-bold mb-4 sm:mb-6 sm:pl-4">Basketball Training</h1>
+                <button class="text-base sm:text-lg md:text-xl font-bold text-white rounded-full w-full sm:w-40 h-11 sm:h-12 bg-orange-600 hover:bg-orange-700 active:bg-orange-800 transition-colors sm:ml-4 cursor-pointer border-none">Join Us</button>
             </div>
-            <div class="flex-col w-75 p-5 bg-center bg-cover" style="border: none; background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)) ,url(./assets/pexels-ivan-samkov-4162449.jpg); border-radius: 25px;">
-                <img src="./assets/pexels-willpicturethis-1954524.jpg"  class=" w-70 rounded-xl">
-                <h1 class="text-2xl text-white font-bold pt-3" style="padding-left: 35px;">Fitness Training</h1>
-                <button class="text-2xl font-bold text-white  rounded-full w-40 h-10 m-7 mb-5 ml-12"  style="border: none; background-color: orangered; align-items: center; justify-content: center;">Join Us</button>
+            <!-- Service Card 5 -->
+            <div class="flex flex-col items-center sm:items-start p-4 sm:p-6 bg-center bg-cover rounded-2xl sm:rounded-3xl shadow-xl transition-transform hover:-translate-y-2 active:scale-95" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)) ,url('./assets/pexels-ivan-samkov-4162449.jpg');">
+                <img src="./assets/pexels-willpicturethis-1954524.jpg" alt="Fitness Training" class="w-full h-40 sm:h-48 md:h-56 object-cover rounded-xl mb-3 sm:mb-4">
+                <h1 class="text-lg sm:text-xl md:text-2xl text-white font-bold mb-4 sm:mb-6 sm:pl-4">Fitness Training</h1>
+                <button class="text-base sm:text-lg md:text-xl font-bold text-white rounded-full w-full sm:w-40 h-11 sm:h-12 bg-orange-600 hover:bg-orange-700 active:bg-orange-800 transition-colors sm:ml-4 cursor-pointer border-none">Join Us</button>
             </div>
-            <div class="flex-col w-75 p-5 bg-center bg-cover" style="border: none; background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)) ,url(./assets/pexels-ivan-samkov-4162449.jpg); border-radius: 25px;">
-                <img src="./assets/pexels-cottonbro-6292463.jpg"  class=" w-70 rounded-xl">
-                <h1 class="text-2xl text-white font-bold pt-3" style="padding-left: 35px;">Tennis Training</h1>
-                <button class="text-2xl font-bold text-white  rounded-full w-40 h-10 m-7 mb-5 ml-12"  style="border: none; background-color: orangered; align-items: center; justify-content: center;">Join Us</button>
+            <!-- Service Card 6 -->
+            <div class="flex flex-col items-center sm:items-start p-4 sm:p-6 bg-center bg-cover rounded-2xl sm:rounded-3xl shadow-xl transition-transform hover:-translate-y-2 active:scale-95" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)) ,url('./assets/pexels-cottonbro-6292463.jpg');">
+                <img src="./assets/pexels-cottonbro-6292463.jpg" alt="Tennis Training" class="w-full h-40 sm:h-48 md:h-56 object-cover rounded-xl mb-3 sm:mb-4">
+                <h1 class="text-lg sm:text-xl md:text-2xl text-white font-bold mb-4 sm:mb-6 sm:pl-4">Tennis Training</h1>
+                <button class="text-base sm:text-lg md:text-xl font-bold text-white rounded-full w-full sm:w-40 h-11 sm:h-12 bg-orange-600 hover:bg-orange-700 active:bg-orange-800 transition-colors sm:ml-4 cursor-pointer border-none">Join Us</button>
             </div>
         </div>
     </div>
-    <div style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.6)) ,url(./assets/pexels-bemistermister-3490348.jpg);" class="flex flex-row h-230 bg-center bg-cover"  >
-        <div>
-            <h4 class="pl-20 pt-10 text-3xl font-bold" style="color: orangered;"  id="projects">Projects</h4>
-            <img src="./assets/pexels-leonmart-1552106.jpg" class="w-xl pl-20 pt-15 h-180">
+
+    <div style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)) ,url('./assets/pexels-bemistermister-3490348.jpg');" class="flex flex-col lg:flex-row py-12 sm:py-16 md:py-24 px-4 sm:px-6 md:px-20 bg-center bg-cover min-h-screen gap-8 sm:gap-10 lg:gap-20">
+        <div class="lg:w-1/3 flex flex-col items-center lg:items-start w-full">
+            <h4 class="text-xl sm:text-2xl md:text-3xl font-bold text-orange-600 mb-6 sm:mb-8 lg:pl-10 text-left w-full" id="FAQ">FAQ</h4>
+            <img src="./assets/pexels-leonmart-1552106.jpg" alt="Fitness FAQ" class="w-full max-w-sm lg:hidden rounded-2xl object-cover mb-6 sm:mb-8 shadow-2xl">
+            <img src="./assets/pexels-leonmart-1552106.jpg" alt="Fitness FAQ" class="hidden lg:block w-full max-w-md xl:max-w-lg rounded-2xl object-cover shadow-2xl lg:ml-10 h-auto">
         </div>
-        <div class="flex flex-col">
-        <div class="mt-20 ml-15 w-160 h-40 pl-10 pt-5 pr-10 pt-5 pb-20" style="border: none; border-radius: 25px; background-color: rgba(39, 35, 35, 0.856)">
-            <h1 class="text-3xl  font-bold" style="color: orangered;">How can our fitnees improve yourself?</h1>
-            <p class="font-bold text-lag text-white mt-5">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis ex ullam nulla tenetur id nobis tempora, ipsa eius repellendus consectetur amet quo assumenda saepe harum ipsum adipisci delectus qui animi!</p>
-        </div>
-         <div class="mt-5 ml-15 w-160 h-40 pl-10 pt-5 pr-10 pt-5 pb-20" style="border: none; border-radius: 25px; background-color: rgba(39, 35, 35, 0.856)">
-            <h1 class="text-3xl  font-bold" style="color: orangered;">How can our fitnees improve yourself?</h1>
-            <p class="font-bold text-lag text-white mt-5">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis ex ullam nulla tenetur id nobis tempora, ipsa eius repellendus consectetur amet quo assumenda saepe harum ipsum adipisci delectus qui animi!</p>
-        </div>
-         <div class="mt-5 ml-15 w-160 h-40 pl-10 pt-5 pr-10 pt-5 pb-20" style="border: none; border-radius: 25px; background-color: rgba(39, 35, 35, 0.856)">
-            <h1 class="text-3xl  font-bold" style="color: orangered;">How can our fitnees improve yourself?</h1>
-            <p class="font-bold text-lag text-white mt-5">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis ex ullam nulla tenetur id nobis tempora, ipsa eius repellendus consectetur amet quo assumenda saepe harum ipsum adipisci delectus qui animi!</p>
-        </div>
-         <div class="mt-5 ml-15 w-160 h-40 pl-10 pt-5 pr-10 pt-5 pb-20" style="border: none; border-radius: 25px; background-color: rgba(39, 35, 35, 0.856)">
-            <h1 class="text-3xl  font-bold" style="color: orangered;">How can our fitnees improve yourself?</h1>
-            <p class="font-bold text-lag text-white mt-5">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis ex ullam nulla tenetur id nobis tempora, ipsa eius repellendus consectetur amet quo assumenda saepe harum ipsum adipisci delectus qui animi!</p>
-        </div>
+        
+        <div class="flex flex-col gap-4 sm:gap-6 lg:w-2/3 lg:mt-20 w-full mb-8 sm:mb-10">
+            <div class="p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl shadow-lg transition-transform hover:-translate-y-1 active:scale-95 w-full" style="background-color: rgba(39, 35, 35, 0.856)">
+                <h1 class="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-orange-600 mb-3 sm:mb-4">How can our fitness improve yourself?</h1>
+                <p class="font-bold text-sm sm:text-base md:text-lg text-gray-200 leading-relaxed">Fitness sharpens the body like a well-tuned instrument, boosting strength, energy, and overall well-being. It helps build a foundation for a healthier lifestyle.</p>
+            </div>
+            <div class="p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl shadow-lg transition-transform hover:-translate-y-1 active:scale-95 w-full" style="background-color: rgba(39, 35, 35, 0.856)">
+                <h1 class="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-orange-600 mb-3 sm:mb-4">What is its impact on my life?</h1>
+                <p class="font-bold text-sm sm:text-base md:text-lg text-gray-200 leading-relaxed">Fitness quietly rewires daily life: you move with more energy, sleep better, and get sick less often. It steadies the mind, making stress easier to carry and decisions clearer. Over time, it transforms your approach to challenges.</p>
+            </div>
+            <div class="p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl shadow-lg transition-transform hover:-translate-y-1 active:scale-95 w-full" style="background-color: rgba(39, 35, 35, 0.856)">
+                <h1 class="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-orange-600 mb-3 sm:mb-4">Best time to practice fitness?</h1>
+                <p class="font-bold text-sm sm:text-base md:text-lg text-gray-200 leading-relaxed">The best time is the time you can repeat consistently—biology loves habits more than clocks. Morning workouts often boost focus and discipline for the day, while evening sessions release stress and tension.</p>
+            </div>
+            <div class="p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl shadow-lg transition-transform hover:-translate-y-1 active:scale-95 w-full" style="background-color: rgba(39, 35, 35, 0.856)">
+                <h1 class="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-orange-600 mb-3 sm:mb-4">What equipment do I need?</h1>
+                <p class="font-bold text-sm sm:text-base md:text-lg text-gray-200 leading-relaxed">You can start with zero equipment using bodyweight exercises. As you progress, basics like resistance bands, dumbbells, and a good pair of shoes can help diversify your training regimen.</p>
+            </div>
         </div>
     </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('hidden');
+            navMenu.classList.toggle('flex');
+            navMenu.classList.toggle('flex-col');
+        });
+
+        // Close mobile menu when clicking a link
+        const navLinks = document.querySelectorAll('.link-list');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth < 768) { // md breakpoint in tailwind
+                    navMenu.classList.add('hidden');
+                    navMenu.classList.remove('flex', 'flex-col');
+                }
+            });
+        });
+    </script>
 </body>
 </html>

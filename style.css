@@ -2,6 +2,18 @@
     scroll-behavior: smooth;
 }
 
+/* Ensure images are responsive */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Touch-friendly interactive elements */
+button, a {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
+
 .link-list:hover {
   transition: 0.2s;
   color: orangered;
@@ -17,4 +29,49 @@
     background-color: black;
 }
 
+/* Prevent horizontal scroll on mobile */
+body {
+    overflow-x: hidden;
+}
+
+/* Improve text readability on small screens */
+@media (max-width: 640px) {
+    body {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+}
+
+/* Better spacing for very small screens */
+@media (max-width: 375px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+/* Ensure background images scale properly on all devices */
+@media (max-width: 768px) {
+    [style*="background-image"] {
+        background-size: cover;
+        background-position: center;
+        background-attachment: scroll;
+    }
+}
+
+/* Improve text wrapping on very small screens */
+@media (max-width: 320px) {
+    h1, h2, h3, h4, h5, h6 {
+        word-break: break-word;
+        hyphens: auto;
+    }
+}
+
+/* Better touch targets for mobile */
+@media (max-width: 768px) {
+    button, a {
+        min-height: 44px;
+        min-width: 44px;
+    }
+}
 
